@@ -1,0 +1,1 @@
+Welcome to the DSonPSP wiki! Here, you can check compatibility for our games, read about how our code works and how we're planning to improve it, and more!
